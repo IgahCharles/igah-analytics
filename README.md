@@ -41,5 +41,6 @@ This repository holds the website (published with GitHub Pages from this branch)
 installers attached to each [release](https://github.com/IgahCharles/igah-analytics/releases). The
 application's source code is not published here.
 
-IGAH Analytics is made by [Charles Igah](https://github.com/IgahCharles). It is built on open-source
+IGAH Analytics is made by [Charles Igah](https://igahcharles.github.io), Lecturer at Pan-Atlantic University
+([LinkedIn](https://www.linkedin.com/in/charles-igah-887a8ba9/) · [Google Scholar](https://scholar.google.com/citations?user=KdwtNi0AAAAJ&hl=en)). It is built on open-source
 software; see the [third-party notices](THIRD_PARTY_NOTICES.md).
