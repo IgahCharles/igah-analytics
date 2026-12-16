@@ -1,4 +1,4 @@
-/* IGAH Analytics - download site. No frameworks, no external requests. */
+/* IGAH Analytics - download site. No frameworks; the only external request is the live download count from GitHub's public API. */
 :root {
   --bg: #f7f8fb; --panel: #ffffff; --panel-2: #f1f4f9; --text: #141a26; --text-2: #3c4555; --muted: #667085;
   --border: #e3e7ee; --accent: #2563eb; --accent-2: #7c3aed; --accent-soft: #e8f0fe; --good: #079455;
@@ -53,6 +53,14 @@ a:hover { text-decoration: underline; }
 .hero p.lead { font-size: 19px; color: var(--text-2); max-width: 760px; margin: 0 auto 28px; }
 .cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 .fine { color: var(--muted); font-size: 13.5px; margin-top: 14px; }
+/* live download counter: keeps its space while loading so nothing below it jumps */
+.dl-count { display: flex; align-items: center; gap: 8px; width: fit-content; margin: 18px auto 0; padding: 6px 15px 6px 12px; border-radius: 999px;
+  background: var(--panel); border: 1px solid var(--border); color: var(--text-2); font-size: 14.5px; box-shadow: var(--shadow); }
+.dl-count svg { width: 16px; height: 16px; flex: none; color: var(--accent); }
+.dl-count b { color: var(--text); font-weight: 700; }
+.dl-count:not(.ready) { visibility: hidden; opacity: 0; }
+.dl-count.ready { opacity: 1; transition: opacity .4s ease; }
+.dl-count[hidden] { display: none; }
 .shot { margin: 46px auto 0; max-width: 1080px; border-radius: 16px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 30px 80px rgba(37, 99, 235, .18); background: var(--panel); }
 .shot .bar { display: flex; gap: 6px; padding: 10px 14px; background: var(--panel-2); border-bottom: 1px solid var(--border); }
 .shot .bar i { width: 11px; height: 11px; border-radius: 50%; background: #ff5f57; } .shot .bar i:nth-child(2) { background: #febc2e; } .shot .bar i:nth-child(3) { background: #28c840; }

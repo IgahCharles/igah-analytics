@@ -13,6 +13,7 @@
 <link rel="icon" href="assets/img/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/img/icon-192.png">
 <link rel="stylesheet" href="assets/site.css">
+<noscript><style>.dl-count { display: none; }</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -45,6 +46,10 @@
         <span>User guide (PDF)<span class="sub">240 pages, with 12 worked use cases</span></span>
       </a>
     </div>
+    <p class="dl-count" data-downloads data-count-up title="Installer downloads from GitHub, all versions, counted live">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+      <span><b data-downloads-n>0</b> <span data-downloads-word>downloads</span> so far</span>
+    </p>
     <p class="fine">Free to download &middot; no account &middot; works offline &middot; your data never leaves your computer</p>
     <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/designer.webp" width="1600" height="1000" alt="The IGAH Analytics Designer: a machine learning pipeline of connected modules on a canvas, with the settings panel on the right."></div>
 
@@ -164,6 +169,7 @@
         </div>
       </div>
       <table>
+        <tr data-downloads hidden><td>Downloads</td><td><b data-downloads-n></b> so far, all versions &middot; counted live by GitHub</td></tr>
         <tr><td>System</td><td>Windows 10 or 11, 64-bit</td></tr>
         <tr><td>Disk space</td><td>About 1.1 GB, plus 1.1 GB for the Python used by notebooks</td></tr>
         <tr><td>Internet</td><td>Not needed, except to install extra Python packages</td></tr>
@@ -194,5 +200,6 @@
     <span><a href="CHANGELOG.md">Release notes</a> &middot; <a href="THIRD_PARTY_NOTICES.md">Third-party notices</a> &middot; <a href="https://igahcharles.github.io">About the author</a> &middot; <a href="https://github.com/IgahCharles">GitHub</a></span>
   </div>
 </footer>
+<script src="assets/downloads.js" defer></script>
 </body>
 </html>
