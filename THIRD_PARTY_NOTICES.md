@@ -1,8 +1,9 @@
 # Third-party notices
 
 IGAH Analytics is built on open-source software. This file lists the third-party components that the
-Windows installer (version 1.1.0) contains, with their licences. Each component's full licence text is
-included with the component inside the installed application.
+Windows installer (version 1.1.0) contains, with their licences; the Mac version's differences are listed
+at the end. Each component's full licence text is included with the component inside the installed
+application.
 
 ## The application engine
 
@@ -182,3 +183,14 @@ the libraries it includes are in the `runtime\python` folder of the installation
 ## The interface
 
 - Plotly.js (MIT) for interactive charts.
+
+## The Mac version
+
+The Mac disk image (version 1.1.0, for Apple silicon) contains the same components, built for macOS, with
+these differences:
+
+- **xgboost** instead of **xgboost-cpu**: the same library, whose macOS build has no GPU code anyway.
+- **PyObjC** (MIT License, https://github.com/ronaldoussoren/pyobjc), with which pywebview shows the app
+  window, instead of pythonnet and clr_loader, which do that on Windows.
+- **The LLVM OpenMP runtime** (libomp; Apache License 2.0 with LLVM Exceptions, https://openmp.llvm.org/):
+  the copy that ships with scikit-learn, which LightGBM and XGBoost use as well.

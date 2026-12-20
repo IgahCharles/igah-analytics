@@ -1,5 +1,19 @@
 # Release notes
 
+## 1.1.0 for Mac - December 2026
+
+IGAH Analytics now runs on Macs with Apple silicon (M1 or newer) and macOS 14 Sonoma or later, with the
+same features as the Windows version: download `IGAH-Analytics-1.1.0-mac-arm64.dmg`.
+
+- The app, its engine and IGAH Python are built for macOS. Pipelines, AutoML, Analytics, Experiments,
+  Endpoints, notebooks and scripts work as on Windows.
+- Tooltips, menus and the shortcut lists show the Mac keys (for example ⌘S, and ⇧⌘Z to redo) and the Mac's
+  own wording, such as Finder and the macOS firewall.
+- LightGBM and XGBoost work without Homebrew: the app carries the OpenMP library they need.
+- The app is not signed with an Apple Developer ID. The first time, open it with **Open Anyway** in
+  **System Settings > Privacy & Security**.
+- The user guide explains installing and using IGAH on a Mac.
+
 ## 1.1.0 - December 2026: IGAH Analytics
 
 IGAH becomes **IGAH Analytics**, with three new work areas.

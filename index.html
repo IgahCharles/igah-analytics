@@ -6,7 +6,7 @@
 <title>IGAH Analytics - data analytics, from zero to hero</title>
 <meta name="description" content="A free desktop app for learning and doing data analytics, statistics, experiment design and machine learning - by drag and drop, offline, with the Python code behind every result.">
 <meta property="og:title" content="IGAH Analytics - data analytics, from zero to hero">
-<meta property="og:description" content="Learn step by step, answer business questions, design and analyse experiments, and build machine learning models by drag and drop. Windows, offline.">
+<meta property="og:description" content="Learn step by step, answer business questions, design and analyse experiments, and build machine learning models by drag and drop. Windows and Mac, offline.">
 <meta property="og:image" content="https://igahcharles.github.io/igah-analytics/assets/img/social-card.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -33,20 +33,24 @@
 <main id="main">
 <section class="hero">
   <div class="wrap">
-    <span class="badge">New in 1.1 &middot; Learn, Analytics and Experiments</span>
+    <span class="badge">New &middot; Now on Mac as well as Windows</span>
     <h1>Data analytics, <span>from zero to hero.</span></h1>
     <p class="lead">A desktop app for students, analysts and researchers. Learn step by step, answer business questions, design and analyse experiments, and build machine learning models by drag and drop &mdash; with results in plain language and the Python code behind every one of them.</p>
     <div class="cta">
-      <a class="btn primary" href="https://github.com/IgahCharles/igah-analytics/releases/download/v1.1.0/IGAH-Analytics-Setup-1.1.0.exe">
+      <a class="btn primary" data-os="windows" href="https://github.com/IgahCharles/igah-analytics/releases/download/v1.1.0/IGAH-Analytics-Setup-1.1.0.exe">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
         <span>Download for Windows<span class="sub">Version 1.1.0 &middot; 473 MB &middot; Windows 10/11, 64-bit</span></span>
       </a>
+      <a class="btn" data-os="mac" href="https://github.com/IgahCharles/igah-analytics/releases/download/v1.1.0/IGAH-Analytics-1.1.0-mac-arm64.dmg">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        <span>Download for Mac<span class="sub">Version 1.1.0 &middot; 362 MB &middot; Apple silicon, macOS 14+</span></span>
+      </a>
       <a class="btn" href="https://github.com/IgahCharles/igah-analytics/releases/download/v1.1.0/IGAH-Analytics-User-Guide-1.1.pdf">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h11l5 5v11H4z"/><path d="M15 4v5h5"/><path d="M8 13h8M8 17h6"/></svg>
-        <span>User guide (PDF)<span class="sub">240 pages, with 12 worked use cases</span></span>
+        <span>User guide (PDF)<span class="sub">242 pages, with 12 worked use cases</span></span>
       </a>
     </div>
-    <p class="dl-count" data-downloads data-count-up title="Installer downloads from GitHub, all versions, counted live">
+    <p class="dl-count" data-downloads data-count-up title="Downloads of IGAH Analytics for Windows and Mac from GitHub, all versions, counted live">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
       <span><b data-downloads-n>0</b> <span data-downloads-word>downloads</span> so far</span>
     </p>
@@ -148,12 +152,28 @@
   <div class="wrap">
     <div class="kicker">Install</div>
     <h2>Ready in three steps</h2>
-    <div class="steps">
-      <div class="step"><h3>Download</h3><p>Download <code>IGAH-Analytics-Setup-1.1.0.exe</code> (473 MB). It is large because it carries a complete Python with every library, so nothing else is needed.</p></div>
-      <div class="step"><h3>Install</h3><p>Double-click the file and follow the wizard. No administrator rights needed: it installs for you, or for all users if you choose.</p></div>
-      <div class="step"><h3>Start</h3><p>Open <b>IGAH Analytics</b> from the Start menu, click <b>Learn</b> and start at Level&nbsp;0 &mdash; or open a sample and press Run.</p></div>
+    <div class="os-tabs" role="tablist" aria-label="Your computer" hidden>
+      <button type="button" role="tab" id="tab-windows" aria-controls="install-windows" aria-selected="true">Windows</button>
+      <button type="button" role="tab" id="tab-mac" aria-controls="install-mac" aria-selected="false" tabindex="-1">Mac</button>
     </div>
-    <div class="note"><b>"Windows protected your PC"?</b> Windows shows this warning for new programs downloaded from the internet that are not yet widely known. Click <b>More info</b>, then <b>Run anyway</b>. You can check that your download is intact with its SHA-256 checksum below.</div>
+    <div class="os-panel" id="install-windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3 class="os-title">On Windows</h3>
+      <div class="steps">
+        <div class="step"><h3>Download</h3><p>Download <code>IGAH-Analytics-Setup-1.1.0.exe</code> (473 MB). It is large because it carries a complete Python with every library, so nothing else is needed.</p></div>
+        <div class="step"><h3>Install</h3><p>Double-click the file and follow the wizard. No administrator rights needed: it installs for you, or for all users if you choose.</p></div>
+        <div class="step"><h3>Start</h3><p>Open <b>IGAH Analytics</b> from the Start menu, click <b>Learn</b> and start at Level&nbsp;0 &mdash; or open a sample and press Run.</p></div>
+      </div>
+      <div class="note"><b>"Windows protected your PC"?</b> Windows shows this warning for new programs downloaded from the internet that are not yet widely known. Click <b>More info</b>, then <b>Run anyway</b>. You can check that your download is intact with its SHA-256 checksum below.</div>
+    </div>
+    <div class="os-panel" id="install-mac" role="tabpanel" aria-labelledby="tab-mac">
+      <h3 class="os-title">On a Mac</h3>
+      <div class="steps">
+        <div class="step"><h3>Download</h3><p>Download <code>IGAH-Analytics-1.1.0-mac-arm64.dmg</code> (362 MB) and open it. It carries a complete Python with every library, so nothing else is needed.</p></div>
+        <div class="step"><h3>Install</h3><p>Drag <b>IGAH Analytics</b> onto the <b>Applications</b> folder in the window that opens. For Macs with Apple silicon (M1 or newer) and macOS&nbsp;14 or later.</p></div>
+        <div class="step"><h3>Start</h3><p>Open <b>IGAH Analytics</b> from Applications or Launchpad, click <b>Learn</b> and start at Level&nbsp;0 &mdash; or open a sample and press Run.</p></div>
+      </div>
+      <div class="note"><b>"Apple could not verify IGAH Analytics"?</b> This free app is not signed with an Apple Developer ID, so macOS stops it the first time. Click <b>Done</b>, open <b>System Settings &gt; Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>, then enter your password. You only do this once. You can check that your download is intact with its SHA-256 checksum below.</div>
+    </div>
   </div>
 </section>
 
@@ -162,19 +182,21 @@
     <div class="download">
       <div>
         <h2>Download IGAH Analytics</h2>
-        <p>Version 1.1.0 &middot; December 2026. Updating from 1.0 keeps your pipelines, data, models and notebooks.</p>
+        <p>Version 1.1.0 &middot; December 2026, for Windows and Mac. On Windows, updating from 1.0 keeps your pipelines, data, models and notebooks.</p>
         <div class="cta" style="justify-content:flex-start;margin-top:22px">
-          <a class="btn primary" href="https://github.com/IgahCharles/igah-analytics/releases/download/v1.1.0/IGAH-Analytics-Setup-1.1.0.exe">Download for Windows (473 MB)</a>
+          <a class="btn primary" data-os="windows" href="https://github.com/IgahCharles/igah-analytics/releases/download/v1.1.0/IGAH-Analytics-Setup-1.1.0.exe">Download for Windows (473 MB)</a>
+          <a class="btn" data-os="mac" href="https://github.com/IgahCharles/igah-analytics/releases/download/v1.1.0/IGAH-Analytics-1.1.0-mac-arm64.dmg">Download for Mac (362 MB)</a>
           <a class="btn" href="https://github.com/IgahCharles/igah-analytics/releases/tag/v1.1.0">Release notes</a>
         </div>
       </div>
       <table>
-        <tr data-downloads hidden><td>Downloads</td><td><b data-downloads-n></b> so far, all versions &middot; counted live by GitHub</td></tr>
-        <tr><td>System</td><td>Windows 10 or 11, 64-bit</td></tr>
-        <tr><td>Disk space</td><td>About 1.1 GB, plus 1.1 GB for the Python used by notebooks</td></tr>
+        <tr data-downloads hidden><td>Downloads</td><td><b data-downloads-n></b> so far, Windows and Mac, all versions &middot; counted live by GitHub</td></tr>
+        <tr><td>System</td><td>Windows 10 or 11, 64-bit<br>Mac with Apple silicon (M1 or newer), macOS 14 or later</td></tr>
+        <tr><td>Disk space</td><td>About 1.1 GB on Windows or 0.7 GB on a Mac, plus about 1 GB for the Python used by notebooks</td></tr>
         <tr><td>Internet</td><td>Not needed, except to install extra Python packages</td></tr>
-        <tr><td>Rights</td><td>No administrator rights needed</td></tr>
-        <tr><td>SHA-256</td><td><code>0c2d452c3c80f878d8ffb5f53e284b496499aebfa6cd6db6e5fe43afd7e28ad8</code></td></tr>
+        <tr><td>Rights</td><td>Windows: no administrator rights needed<br>Mac: an administrator password once, to allow the app</td></tr>
+        <tr><td>SHA-256 (Windows)</td><td><code>0c2d452c3c80f878d8ffb5f53e284b496499aebfa6cd6db6e5fe43afd7e28ad8</code></td></tr>
+        <tr><td>SHA-256 (Mac)</td><td><code>26e5c99025fdb33c17bb7280e577acb470f106fa56baa0c308ce9258cdb7b9ca</code></td></tr>
       </table>
     </div>
   </div>
@@ -187,9 +209,10 @@
     <details><summary>Does my data leave my computer?</summary><p>No. Everything runs on your own computer: no account, no cloud, no tracking. The only time IGAH goes online is when you choose to install extra Python packages, or when you allow other computers on your network to call your endpoints.</p></details>
     <details><summary>Who is it for?</summary><p>Students and beginners who want to learn data analytics and machine learning step by step; teachers who need a reliable classroom tool that works offline; analysts and researchers who want answers, statistics and deployable models without writing code &mdash; and the code when they want it.</p></details>
     <details><summary>Do I need to install Python?</summary><p>No. IGAH Analytics brings its own Python and libraries (pandas, NumPy, SciPy, scikit-learn, statsmodels, LightGBM, XGBoost, CatBoost, Jupyter and more).</p></details>
-    <details><summary>Does it run on macOS or Linux?</summary><p>Not yet: IGAH Analytics is a Windows app.</p></details>
-    <details><summary>How do I update?</summary><p>Download the newer installer and run it. Your pipelines, data, models, notebooks, environments and learning progress are kept.</p></details>
-    <details><summary>Can I use it to teach?</summary><p>Yes &mdash; it was built for that. It runs offline, needs no accounts, gives the same results on every computer, and the user guide includes lesson plans, exercises and assessment ideas.</p></details>
+    <details><summary>Does it run on a Mac, or on Linux?</summary><p>On a Mac, yes: on Macs with Apple silicon (M1 or newer) running macOS 14 Sonoma or later. Macs with an Intel processor are not supported. Linux: not yet.</p></details>
+    <details><summary>Why does my Mac say it could not verify IGAH Analytics?</summary><p>IGAH Analytics is free and not signed with an Apple Developer ID, so macOS asks you to confirm the first time you open it. Click <b>Done</b>, open <b>System Settings &gt; Privacy &amp; Security</b>, click <b>Open Anyway</b> and enter your password. You only do this once.</p></details>
+    <details><summary>How do I update?</summary><p>Download the newer version and install it the same way: run the installer on Windows, or drag the app onto Applications on a Mac and choose Replace. Your pipelines, data, models, notebooks, environments and learning progress are kept.</p></details>
+    <details><summary>Can I use it to teach?</summary><p>Yes &mdash; it was built for that. It runs offline on Windows and Mac, needs no accounts, gives the same results every time, and the user guide includes lesson plans, exercises and assessment ideas.</p></details>
   </div>
 </section>
 </main>
@@ -200,6 +223,7 @@
     <span><a href="CHANGELOG.md">Release notes</a> &middot; <a href="THIRD_PARTY_NOTICES.md">Third-party notices</a> &middot; <a href="https://igahcharles.github.io">About the author</a> &middot; <a href="https://github.com/IgahCharles">GitHub</a></span>
   </div>
 </footer>
+<script src="assets/platform.js" defer></script>
 <script src="assets/downloads.js" defer></script>
 </body>
 </html>

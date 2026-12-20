@@ -1,7 +1,8 @@
 /* Live download counter.
-   Adds up the installer (.exe) downloads of every IGAH Analytics release, as counted by
-   GitHub, and shows the total in each element marked data-downloads. If GitHub cannot be
-   reached the counters stay hidden, so the page never shows a wrong or empty number. */
+   Adds up the downloads of the Windows installer (.exe) and the Mac disk image (.dmg) of every
+   IGAH Analytics release, as counted by GitHub, and shows the total in each element marked
+   data-downloads. If GitHub cannot be reached the counters stay hidden, so the page never shows
+   a wrong or empty number. */
 (function () {
   var API = 'https://api.github.com/repos/IgahCharles/igah-analytics/releases?per_page=100';
   var slots = document.querySelectorAll('[data-downloads]');
@@ -21,7 +22,7 @@
       clearTimeout(timer);
       var total = 0;
       releases.forEach(function (rel) {
-        (rel.assets || []).forEach(function (a) { if (/\.exe$/i.test(a.name)) total += a.download_count; });
+        (rel.assets || []).forEach(function (a) { if (/\.(exe|dmg)$/i.test(a.name)) total += a.download_count; });
       });
       slots.forEach(function (el) { show(el, total); });
     })

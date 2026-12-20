@@ -2,7 +2,7 @@
 
 <h1 align="center">IGAH Analytics</h1>
 <p align="center"><b>Data analytics, from zero to hero.</b><br>
-A Windows desktop app for learning and doing data analytics, statistics, experiment design and machine learning.</p>
+A desktop app for Windows and Mac for learning and doing data analytics, statistics, experiment design and machine learning.</p>
 
 <p align="center">
   <a href="https://igahcharles.github.io/igah-analytics/"><b>Website</b></a> ·
@@ -29,11 +29,21 @@ Everything runs offline on your own computer, and every analysis shows the Pytho
 
 ## Install
 
+**Windows**
+
 1. Download `IGAH-Analytics-Setup-1.1.0.exe` from the [latest release](https://github.com/IgahCharles/igah-analytics/releases/latest).
 2. Run it; no administrator rights are needed. If Windows shows *Windows protected your PC*, click **More info** and **Run anyway**.
 3. Open **IGAH Analytics** from the Start menu and click **Learn**.
 
 Requirements: Windows 10 or 11, 64-bit; about 2.2 GB of disk space including the bundled Python.
+
+**Mac**
+
+1. Download `IGAH-Analytics-1.1.0-mac-arm64.dmg` from the [latest release](https://github.com/IgahCharles/igah-analytics/releases/latest) and open it.
+2. Drag **IGAH Analytics** onto **Applications**.
+3. Open it from Applications. The first time, macOS says it could not verify the app, because it is not signed with an Apple Developer ID: click **Done**, then **Open Anyway** in **System Settings > Privacy & Security**, and enter your password. You only do this once.
+
+Requirements: a Mac with Apple silicon (M1 or newer) and macOS 14 or later; about 1.7 GB of disk space including the bundled Python.
 
 ## About this repository
 
